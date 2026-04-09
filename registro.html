@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro | Conquer Blocks</title>
+</head>
+<body>
+  <header>
+    <figure>
+      <img src="img/home/banner-home-cb.avif" alt="Logotipo de Conquer Blocks" width="150" height="auto">
+    </figure>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="registro.html"><strong>Registro</strong></a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Registrarse</h1>
+      <p>Crea tu cuenta en Conquer Blocks marcando el formulario siguiente.</p>
+      
+      <form action="#" method="POST">
+        <fieldset>
+          <legend>Datos Personales</legend>
+          
+          <label for="nombre">Nombre Completo:</label><br>
+          <input type="text" id="nombre" name="nombre" required><br><br>
+          
+          <label for="fecha_nacimiento">Fecha de Nacimiento:</label><br>
+          <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required><br><br>
+          
+          <label for="email">Correo Electrónico:</label><br>
+          <input type="email" id="email" name="email" required><br><br>
+          
+          <label for="direccion">Dirección Postal:</label><br>
+          <input type="text" id="direccion" name="direccion"><br><br>
+          
+          <label for="web">Página Web:</label><br>
+          <input type="url" id="web" name="web"><br><br>
+        </fieldset>
+
+        <fieldset>
+          <legend>Perfil Público</legend>
+
+          <label for="foto">Foto de Perfil:</label><br>
+          <input type="file" id="foto" name="foto" accept="image/png, image/jpeg"><br><br>
+          
+          <label for="biografia">Biografía:</label><br>
+          <textarea id="biografia" name="biografia" rows="5" cols="40"></textarea><br><br>
+        </fieldset>
+
+        <button type="submit">Crear cuenta</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Conquer Blocks. Todos los derechos reservados.</p>
+    <ul>
+      <li><a href="aviso-legal.html">Aviso Legal</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
